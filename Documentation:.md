@@ -1,4 +1,4 @@
-* Code Documentation: JavaDoc URL: 
+# Code Documentation: JavaDoc URL: 
 
  http://csweb01.csueastbay.edu/~sq7942/Group7_Project3/KingPin_Java2/
 
