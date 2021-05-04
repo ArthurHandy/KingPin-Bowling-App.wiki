@@ -1,5 +1,4 @@
-Welcome to the KingPin wiki!
-This is group 7 for cs401!
+Welcome to the KingPin mobile app wiki!
 
 To the right you will find pages that you can access for information regarding KingPin, an app to keep track of your bowling scores.
 
