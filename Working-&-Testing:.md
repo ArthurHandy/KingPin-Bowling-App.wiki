@@ -34,6 +34,8 @@ User then fills out each frame with a score from 0-10.
 
 ![KingPinApp8](https://user-images.githubusercontent.com/71150400/117030142-2df42d80-acb4-11eb-8e40-87fa4b338138.PNG)
 
+User can see total score with the total button at the bottom of the screen.
+
 ![KingPinApp9](https://user-images.githubusercontent.com/71150400/117030160-32204b00-acb4-11eb-932a-1fdcf06635c8.PNG)
 
 ![KingPinApp10](https://user-images.githubusercontent.com/71150400/117030183-351b3b80-acb4-11eb-9658-92fcf431c38c.PNG)
