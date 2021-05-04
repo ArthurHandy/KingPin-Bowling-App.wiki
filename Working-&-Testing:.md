@@ -42,6 +42,12 @@ User will be notified that their score has been saved. To see game, user uses th
 
 ![KingPinApp10](https://user-images.githubusercontent.com/71150400/117030183-351b3b80-acb4-11eb-9658-92fcf431c38c.PNG)
 
+User can tap stats button to view all previous games played.
+
+![KingPinApp5](https://user-images.githubusercontent.com/71150400/117030108-25035c00-acb4-11eb-814a-a0b0b4e2d541.PNG)
+
+Pick which game you want to see.
+
 ![KingPinApp11](https://user-images.githubusercontent.com/71150400/117030205-38aec280-acb4-11eb-9d3c-8cacc6142eca.PNG)
 
 User can see pie chart of previous game.
