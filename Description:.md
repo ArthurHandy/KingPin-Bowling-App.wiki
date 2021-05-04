@@ -1,6 +1,3 @@
-Description- description of how system works including:
-
-
 # Design Document: 
 https://drive.google.com/file/d/1IcXdUGKE2EnKNCL7YhZXAvBREpt3pft9/view?usp=sharing
 
