@@ -34,9 +34,11 @@ User then fills out each frame with a score from 0-10.
 
 ![KingPinApp8](https://user-images.githubusercontent.com/71150400/117030142-2df42d80-acb4-11eb-8e40-87fa4b338138.PNG)
 
-User can see total score with the total button at the bottom of the screen.
+User can see total score with the total button at the bottom of the screen. Once done, click the green checkmark.
 
 ![KingPinApp9](https://user-images.githubusercontent.com/71150400/117030160-32204b00-acb4-11eb-932a-1fdcf06635c8.PNG)
+
+User will be notified that their score has been saved. To see game, user uses the home button.
 
 ![KingPinApp10](https://user-images.githubusercontent.com/71150400/117030183-351b3b80-acb4-11eb-9658-92fcf431c38c.PNG)
 
@@ -47,6 +49,7 @@ User can see pie chart of previous game.
 ![KingPinApp12](https://user-images.githubusercontent.com/71150400/117030217-3b111c80-acb4-11eb-8c3a-f86ba8d1abf8.PNG)
 
 User can see stats from previous game.
+
 ![KingPinApp13](https://user-images.githubusercontent.com/71150400/117030232-3ea4a380-acb4-11eb-8c48-4b8c7244aa52.PNG)
 
 ![KingPinApp14](https://user-images.githubusercontent.com/71150400/117030246-4106fd80-acb4-11eb-8756-2a1119d9edd6.PNG)
