@@ -2,14 +2,6 @@
 
  http://csweb01.csueastbay.edu/~sq7942/Group7_Project3/KingPin_Java2/
 
-* Scrum Project Docs
-  * show a screen shot that is READABLE (make it large enough) that shows the final Scrum Board with various taks and who completed them
-  * show velocity chart
-  * show burndown chart
-
-* Communications
-  * show proof of use of following (via screenshots /charts): Android Studio, JUnit Test Cases, Git , OpenSource GitHub Repository, ZenHub and Slack
-
 # Scrum Project Docs
 Final Scrum Board with various tasks and who completed them
 ![ScrumBoard](https://user-images.githubusercontent.com/71150400/116985904-f7052400-ac81-11eb-9643-8c1acee09c8f.PNG)
