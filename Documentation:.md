@@ -10,7 +10,7 @@
 
 # Scrum Project Docs
 Final Scrum Board with various tasks and who completed them
-![ScrumBoard](https://user-images.githubusercontent.com/71150400/116983538-164e8200-ac7f-11eb-813b-02dc7f2e63ad.PNG)
+![ScrumBoard](https://user-images.githubusercontent.com/71150400/116985186-fc15a380-ac80-11eb-86dd-26903ed05312.PNG)
 
 # Discord
 ![Discord](https://user-images.githubusercontent.com/71150400/116983542-18184580-ac7f-11eb-8492-baf214b3a09a.PNG)
