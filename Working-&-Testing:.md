@@ -9,13 +9,16 @@ Code testing was done for two classes. Game and Enter score class. The setter an
 
 
 # Working Instance 1-X
-Login and Register page
-
+Login page
 ![KingPinApp1](https://user-images.githubusercontent.com/71150400/117030020-10bf5f00-acb4-11eb-88b0-19c2b05e0f3b.PNG)
+
+Register page
 ![KingPinApp2](https://user-images.githubusercontent.com/71150400/117030052-14eb7c80-acb4-11eb-921c-6cf7e71416df.PNG)
 
-Gives error if email is incorrect and if password does not match. Also has a box that the user can check to show password.
+Gives error if email is incorrect and if password does not match.
 ![KingPinApp3](https://user-images.githubusercontent.com/71150400/117030089-1fa61180-acb4-11eb-821a-fe4bc631844e.PNG)
+
+User can also check the box to show password.
 ![KingPinApp4](https://user-images.githubusercontent.com/71150400/117030097-22a10200-acb4-11eb-86dc-276a4c2f5438.PNG)
 
 Home page that allows the user to look at their stats of previous games and the ability to create a new game. User then fills out each frame with a score from 0-10. 
