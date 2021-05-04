@@ -7,3 +7,5 @@
 
 * Communications
   * show proof of use of following (via screenshots /charts): Android Studio, JUnit Test Cases, Git , OpenSource GitHub Repository, ZenHub and Slack
+
+# Discord
