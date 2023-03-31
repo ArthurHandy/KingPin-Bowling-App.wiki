@@ -2,4 +2,20 @@
 https://drive.google.com/file/d/1IcXdUGKE2EnKNCL7YhZXAvBREpt3pft9/view?usp=sharing
 
 # State of System
-KingPin is an Android Mobile Application.system currently running, the state is functioning, meetup pages which is included in design documents is not implemented yet, database included & currently functioning.The login and register page both use Firebase authentication login. Both the login and register page has a box that the user can click to show password and a progress bar to show when the app is loading from user interaction. The register page also has confirm password box. The user has to create a password that is longer than seven characters in order to work. Once the user is logged in they can add games or view their previous game statistics. Their game statistic are shown by frame and can be seen in a list or a pie chart. The games entered by the user are saved to the database. each user has a database for storing game data, and user data. meetup pages which is included in design documents is not implemented yet, database included currently functioning.
+KingPin is an Android Mobile Application made in Android Studio using Java and Google Firebase Authentication. The system is currently running, the state is functioning, meetup pages is working. The App contains 7 different pages and all the UI functions are working properly. The games entered by the user are saved to Firebase authentication. Each user has their own database for storing game data, and user data.  
+
+`Login`: User email, password, and show password box
+
+`Create Account`: User email, password, confirm password, and confirm password box
+
+`Home`: Stats button, add game button, and sign out button
+
+`Add Game`: Enter name, frame number, roll 1, roll 2, save button, total button, and sign out button
+
+`Score Saved`: Notification of game save with home button and sign out button
+
+`Stats`: Pick what game user would like to see and sign out button
+
+`Pie Chart`: Displays a colored pie chart with total score in middle, back button, next button (See a different view with all the frames), and sign out button
+
+`Pie Chart Next`: Shows users game in a different view
